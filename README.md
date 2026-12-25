@@ -5,7 +5,7 @@ A list of free Quran learning tools and printable PDFs made by [Quran Plus Schoo
 ## Start here
 
 - **My child does not know the Arabic letters yet:** print the [alphabet chart](https://quranplusschool.com/assets/downloads/noorani-qaida-alphabet-chart.pdf), then open [lesson 1 of the Noorani Qaida](https://quranplusschool.com/noorani-qaida-lesson-01).
-- **My child reads slowly:** use the [Digital Qaida](https://quranplusschool.com/qaida-classroom) with audio. Listen to one line, then let the child read it back.
+- **My child reads slowly:** use the [Digital Qaida](https://quranplusschool.com/qaida-classroom). Read one line together, mark each box correct or needs practice, then let the child read it back.
 - **My child is memorising:** test today's lesson with the [hifz test](https://quranplusschool.com/quran-hifz-test-online) and record it in the [hifz tracker](https://quranplusschool.com/hifz-tracker-sabaq-sabqi-manzil).
 - **I teach a class:** mark each student's mistakes on the exact word with the [mistake tracker](https://quranplusschool.com/quran-mistake-tracker).
 
@@ -13,7 +13,7 @@ A list of free Quran learning tools and printable PDFs made by [Quran Plus Schoo
 
 | Resource | Type | Language |
 |---|---|---|
-| [Digital Qaida with audio, all 17 lessons](https://quranplusschool.com/qaida-classroom) | Online | English, Urdu, Hindi, French |
+| [Digital Qaida, all 17 lessons, interactive](https://quranplusschool.com/qaida-classroom) | Online | English, Urdu, Hindi, French |
 | [Noorani Qaida, kids' edition](https://quranplusschool.com/assets/downloads/noorani-qaida-kids-english-urdu.pdf) | PDF | English and Urdu |
 | [Noorani Qaida, adults' edition](https://quranplusschool.com/assets/downloads/noorani-qaida-adults-english-urdu.pdf) | PDF | English and Urdu |
 | [Arabic alphabet chart](https://quranplusschool.com/assets/downloads/noorani-qaida-alphabet-chart.pdf) | PDF | Arabic |
